@@ -1,0 +1,112 @@
+Tableau d’objet 
+
+1 : import java.Uti.*
+2 : déclarer une class A
+3 : déclarer un tableau
+     Arraylist tab = new ArrayList()
+4 : create objet de la class A
+5 : saisir 
+6 : Ajout dans le tableau d’objet Tab 
+	Tab.add(oA)
+
+Liste du tableau Arraylist 
+Tab : 
+A1                     A2
+1                        Toto
+2                        Titi
+3                         Tata
+
+Inventor<nomduclass> it = nomTableau.inserter();
+while(it.hasNext()){
+	Nomduclass ob = it.next();
+		ob.a1
+		ob.a2
+	}
+
+
+1 : Présentation
+Java est un langage orienté objet et portable.
+ Il est écrit sur un système et exécuté sur un autre, ce qui en fait un langage multiplateforme.
+ En anglais, on dit WORA (Write Once, Run Anywhere), c’est-à-dire écrire une fois, exécuter partout.
+ Pour exécuter un programme Java, il faut installer une machine spéciale appelée JVM (Java Virtual Machine).
+
+2 : Plateformes Java
+Java est divisé en plusieurs éditions selon le type d’application développée :
+J2SE (Java 2 Standard Edition) :
+ Utilisée pour le développement d’applications standards (bureautiques).
+ Elle comprend les bases de la programmation orientée objet (POO) : classes, objets, héritage, etc.
+ Elle inclut aussi JDBC (Java Database Connectivity) pour la connexion aux bases de données.
+
+
+J2ME (Java 2 Micro Edition) :
+ Conçue pour les appareils mobiles ou embarqués (téléphones GSM, appareils électroniques, électroménagers intelligents, etc.).
+ Elle permet de créer des applications légères et optimisées pour ces environnements à ressources limitées.
+
+
+3 : Les outils de développement (environnement d’exécution)
+JDK (Java Development Kit) :
+ C’est le kit de développement Java. Il contient :
+
+
+JVM (Java Virtual Machine) : pour exécuter les programmes Java.
+
+
+Packages et bibliothèques : ensemble de classes prêtes à l’emploi pour faciliter le développement.
+
+
+B : Environnement d’édition (IDE)
+ Pour écrire, compiler et exécuter facilement du code Java, on utilise des environnements de développement intégrés (IDE) tels que :
+ Eclipse, NetBeans, IntelliJ IDEA, JCreator, ou WebSphere.
+
+
+C : Serveurs Web et d’applications
+ Pour héberger et exécuter des applications Java côté serveur, on utilise :
+ Apache Tomcat, GlassFish, JBoss, etc.
+
+
+
+4 : Programmation Java
+A : Compilation
+ Le code Java doit être compilé avant d’être exécuté.
+
+
+B : Code source
+ Le programme est écrit dans un fichier ayant l’extension .java.
+
+
+C : Code exécutable (Bytecode)
+ Après compilation, le fichier .java devient un fichier .class, contenant le bytecode, qui sera exécuté par la JVM.
+
+
+
+
+
+
+
+Collection 
+
+1 : presentation
+Appelé aussi tableau d’objets il est existe plusieur tableaux d’objete : 
+		List
+		Arraylist
+		Hahtable
+		Vector
+Pour utiliser les tableaux d’objets dans un programme java importer le package : java.util.x;
+
+
+2 : 
+A : déclaration d’un tableau d’objet : 
+   Syntaxe : 
+	Arraylist nomd’objet = new Arraulist();
+   Example : 
+	Arraylist tab = new Arraylist();
+	
+B : remplissage d’un tableau : 
+	Pour remplir un tableau , il faut déclarer ou descrive un modèle ou classe 
+   Syntaxe : 
+	nomd’objettableau.add(nomd’objetclasse)
+
+
+
+
+    
